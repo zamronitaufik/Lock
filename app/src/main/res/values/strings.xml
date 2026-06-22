@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Assistive Buttons</string>
+    <string name="app_description">Tombol mengambang sederhana untuk volume naik, volume turun, dan lock screen.</string>
+    <string name="button_overlay_permission">Aktifkan izin tampilan mengambang</string>
+    <string name="button_admin_permission">Aktifkan izin lock screen</string>
+    <string name="button_start_floating">Mulai tombol mengambang</string>
+    <string name="button_stop_floating">Hentikan tombol mengambang</string>
+    <string name="setup_hint">Langkah pakai: aktifkan izin tampilan mengambang, aktifkan izin lock screen, lalu tekan mulai. Panel kecil bisa digeser ke sisi layar.</string>
+    <string name="overlay_status_format">Izin mengambang: %1$s</string>
+    <string name="lock_status_format">Izin lock screen: %1$s</string>
+    <string name="service_status_format">Panel assistive: %1$s</string>
+    <string name="device_admin_label">Lock Screen Assistive Buttons</string>
+    <string name="device_admin_description">Dipakai agar tombol Lock bisa mematikan layar tanpa tombol power fisik.</string>
+    <string name="device_admin_explanation">Aplikasi ini hanya memakai izin admin perangkat untuk fungsi lock screen. Tidak menghapus data atau mengatur sandi.</string>
+    <string name="drag_label">GESER</string>
+    <string name="volume_down">-</string>
+    <string name="volume_up">+</string>
+    <string name="lock_text">LOCK</string>
+    <string name="close_text">×</string>
+</resources>
