@@ -41,6 +41,22 @@
                 <action android:name="android.app.action.DEVICE_ADMIN_ENABLED" />
             </intent-filter>
         </receiver>
+
+        <receiver
+            android:name=".AssistiveWidgetProvider"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+                <action android:name="com.example.assistivebuttons.ACTION_VOLUME_UP" />
+                <action android:name="com.example.assistivebuttons.ACTION_VOLUME_DOWN" />
+                <action android:name="com.example.assistivebuttons.ACTION_LOCK_SCREEN" />
+                <action android:name="com.example.assistivebuttons.ACTION_OPEN_APP" />
+            </intent-filter>
+
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/assistive_widget_info" />
+        </receiver>
     </application>
 
 </manifest>

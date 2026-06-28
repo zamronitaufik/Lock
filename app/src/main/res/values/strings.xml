@@ -18,4 +18,8 @@
     <string name="volume_up">+</string>
     <string name="lock_text">LOCK</string>
     <string name="close_text">×</string>
+    <string name="widget_title">Assistive Widget</string>
+    <string name="widget_description">Widget home screen untuk volume naik, volume turun, dan lock screen.</string>
+    <string name="widget_open_app">BUKA APP</string>
+    <string name="widget_lock_permission_missing">Aktifkan izin lock screen dulu di aplikasi</string>
 </resources>

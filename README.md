@@ -5,6 +5,7 @@ Aplikasi Android sederhana dengan tombol mengambang untuk:
 - volume naik
 - volume turun
 - lock screen
+- widget home screen
 
 ## Cara pakai
 
@@ -15,6 +16,16 @@ Aplikasi Android sederhana dengan tombol mengambang untuk:
    - izin tampilan mengambang
    - izin lock screen
 5. Tekan `Mulai tombol mengambang`.
+
+## Cara pakai widget
+
+1. Install APK versi terbaru yang sudah memuat widget.
+2. Tekan lama area kosong di home screen Android.
+3. Buka menu `Widget`.
+4. Cari `Assistive Buttons`.
+5. Tarik widget ke home screen.
+6. Tombol `-`, `+`, dan `LOCK` bisa langsung dipakai dari widget.
+7. Tombol `BUKA APP` dipakai untuk membuka aplikasi jika ingin mengatur izin atau menyalakan panel mengambang.
 
 ## Build APK via GitHub
 
@@ -38,4 +49,5 @@ Aplikasi Android sederhana dengan tombol mengambang untuk:
 - Fungsi lock screen memakai `DevicePolicyManager`, jadi izin admin perangkat harus diaktifkan satu kali.
 - Panel tombol mengambang bisa digeser.
 - Tombol `×` pada panel dipakai untuk menutup panel.
+- Widget hanya muncul di home screen, bukan di atas semua aplikasi.
 - APK yang dihasilkan oleh workflow adalah `debug APK`, jadi biasanya saat install pertama kali Android akan meminta izin instalasi dari browser/file manager.
